@@ -1,0 +1,54 @@
+﻿\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,headheight=14pt,headsep=13pt,footskip=28pt]{geometry}
+\usepackage{fontspec,graphicx,booktabs,amsmath,placeins,needspace,fancyhdr,titlesec,tabularx,xcolor}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\IfFontExistsTF{Arial}{\setsansfont{Arial}}{\setsansfont{TeX Gyre Heros}}
+\usepackage[hidelinks,pdfdisplaydoctitle=true,pdflang={en-GB}]{hyperref}
+\urlstyle{same}
+\definecolor{ink}{HTML}{182F3C}
+\definecolor{muted}{HTML}{50636C}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.13}
+\renewcommand{\topfraction}{.93}
+\renewcommand{\bottomfraction}{.86}
+\renewcommand{\textfraction}{.06}
+\renewcommand{\floatpagefraction}{.65}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+\titleformat{\section}{\color{ink}\bfseries\fontsize{16}{18}\selectfont}{}{0pt}{}
+\titleformat{\subsection}{\color{ink}\bfseries\fontsize{13}{15}\selectfont}{}{0pt}{}
+\titleformat{\subsubsection}{\bfseries\normalsize}{}{0pt}{}
+\titlespacing*{\section}{0pt}{13pt plus 2pt minus 3pt}{3pt}
+\titlespacing*{\subsection}{0pt}{10pt plus 1pt minus 2pt}{2pt}
+\titlespacing*{\subsubsection}{0pt}{7pt}{1pt}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{.35pt}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}\runningtitle}
+\fancyhead[R]{\sffamily\footnotesize\color{muted}Gounder and Schmidt}
+\fancyfoot[C]{\sffamily\small\thepage}
+\newcommand{\tophead}[1]{\Needspace{8\baselineskip}\phantomsection\section*{#1}\addcontentsline{toc}{section}{#1}}
+\newcommand{\subhead}[1]{\Needspace{4\baselineskip}\phantomsection\subsection*{#1}\addcontentsline{toc}{subsection}{#1}}
+\newcommand{\minorhead}[1]{\Needspace{4\baselineskip}\phantomsection\subsubsection*{#1}\addcontentsline{toc}{subsubsection}{#1}}
+% Article-style front matter. The unbroken title is retained in the PDF metadata.
+\newcommand{\frontmatter}{%
+  \title{\normalfont\fontsize{19}{22.5}\selectfont\papertitle}%
+  \author{Robin Gounder\textsuperscript{1}\qquad Samuel Schmidt\textsuperscript{1,2}\\[4pt]
+    \small\textsuperscript{1}Vaionex Corporation\qquad\textsuperscript{2}Cornell University\\[-1pt]
+    \small Correspondence to \href{mailto:robin@vaionex.com}{robin@vaionex.com}}%
+  \date{\normalsize\papertype\enspace\textperiodcentered\enspace December 2026}%
+  \begingroup
+    \setlength{\parskip}{0pt}%
+    \maketitle\vspace{-1.8\baselineskip}
+  \endgroup
+}
+\newenvironment{paperabstract}{%
+  \phantomsection\addcontentsline{toc}{section}{Abstract}%
+  \begin{abstract}\setlength{\parindent}{0pt}\noindent\ignorespaces
+}{\end{abstract}}
+\newcommand{\paperkeywords}[1]{%
+  \par\addvspace{6pt}%
+  {\small\noindent\textbf{Keywords}\enspace #1.\par}%
+}
