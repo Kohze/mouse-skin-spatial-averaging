@@ -2,7 +2,7 @@
 
 Robin Gounder (Vaionex Corporation) and Samuel Schmidt (Vaionex Corporation and Cornell University)
 
-[Preprint PDF](Mouse-skin-spatial-averaging.pdf) · [Editable manuscript](manuscript/Mouse.tex) · [Build instructions](manuscript/README.md) · [Immutable release](https://github.com/Kohze/mouse-skin-spatial-averaging/releases/tag/preprint-v1)
+**[Read the paper (PDF)](Spatial%20averaging%20changes%20how%20sequence%20and%20chromatin%20predict%20methylation%20differences%20in%20mouse%20skin.pdf)** · [Zenodo DOI](https://doi.org/10.5281/zenodo.25697274) · [Editable manuscript](manuscript/Mouse.tex) · [Build instructions](manuscript/README.md) · [Immutable release](https://github.com/Kohze/mouse-skin-spatial-averaging/releases/tag/preprint-v1.1)
 
 ## Abstract
 
