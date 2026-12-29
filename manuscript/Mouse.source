@@ -273,7 +273,7 @@ Standard bisulphite measurements also combine methylated and hydroxymethylated c
 
 # Data availability
 
-The GEO series above and the accession manifests identify the source data. The accompanying archive contains processed measurements, coordinate tables, numerical results, analysis scripts and editable figures. 
+The GEO series above identify the source data. The source ZIP contains the manuscript, figures, selected summary tables and analysis scripts. The analyses require separately prepared methylation measurements and reference profiles. 
 
 # Code availability
 

@@ -2,7 +2,7 @@
 
 Robin Gounder and Samuel Schmidt · December 2026
 
-This archive contains the editable XeLaTeX manuscript, bibliography, numbered reference list and 7 vector figures. The Methods section is part of the article. The archive covers the paper and its typesetting files. Study datasets and numerical analysis pipelines are separate.
+This archive contains the editable XeLaTeX manuscript, bibliography, numbered reference list and 7 vector figures. The Methods section is part of the article. Study datasets and the complete numerical pipeline are separate.
 
 ## Building the paper
 
@@ -21,3 +21,11 @@ The Python build regenerates Mouse.tex and Mouse-references.tsv and runs XeLaTeX
 ## Licence
 
 The article and manuscript are available under the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/). The original datasets and cited publications retain their own terms.
+
+## AI disclosure
+
+OpenAI Codex assisted with literature retrieval, analysis code, numerical checks, figure production and manuscript drafting.
+
+## Supporting materials
+
+The ZIP includes selected analysis scripts and aggregate results. The complete numerical pipeline, project dependencies and processed input matrices are outside this release.
