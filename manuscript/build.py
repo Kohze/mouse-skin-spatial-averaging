@@ -48,7 +48,7 @@ def build(base):
 \FloatBarrier
 \tophead{References}
 \begingroup\small
-\setlength{\parskip}{2pt plus .6pt}
+\setlength{\parskip}{1pt plus .3pt}\linespread{0.965}\selectfont
 '''
     refsout=[]
     for i,k in enumerate(order,1):

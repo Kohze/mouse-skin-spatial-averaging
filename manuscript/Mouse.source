@@ -14,7 +14,7 @@ Mouse skin provides a means of separating these possibilities. Age-associated hy
 
 ## Methylation differs between matched windows
 
-After removing annotated genes and their flanks, candidate regulatory elements and selected peaks, we retained 25,219 one-kilobase windows. The ten tail methylomes jointly covered 14,395 of these. The mean young-minus-old difference was 5.13 percentage points (pp). Its Spearman correlation with young H3K9me2 was 0.223 in the window and 0.430 in a surrounding band 6–50 kb away. H3K27me3 in the same band gave $-0.420$ (Fig.~\ref{fig:M1}b). The two surrounding marks were anticorrelated ($-0.875$), making attribution to either mark difficult.
+To ask whether the surrounding chromatin distinguishes individual sites before any spatial averaging, we began with windows of a single, fixed width. After removing annotated genes and their flanks, candidate regulatory elements and selected peaks, we retained 25,219 one-kilobase windows. The ten tail methylomes jointly covered 14,395 of these. The mean young-minus-old difference was 5.13 percentage points (pp). Its Spearman correlation with young H3K9me2 was 0.223 in the window and 0.430 in a surrounding band 6–50 kb away. H3K27me3 in the same band gave $-0.420$ (Fig.~\ref{fig:M1}b). The two surrounding marks were anticorrelated ($-0.875$), making attribution to either mark difficult.
 
 We used two young profiles to match windows from opposite fifths of surrounding H3K9me2 on initial methylation, sequence, coverage and distance from genes. In 929 matched pairs the high-minus-low gap averaged $-0.54$ pp in the other three young profiles and $-4.12$ pp in five old profiles. The difference was 3.58 pp (two-sided label $P=0.0179$, Fig.~\ref{fig:M1}a). Changing the two matching profiles gave estimates from 3.46 to 3.65 pp. These estimates reuse the same mice.
 
@@ -52,7 +52,7 @@ We compared an abrupt change with a gradual transition across consecutive doubli
 
 ## Averaging removes more of the sequence contribution
 
-For the 188,010 pairs separated by 3.2–6.4 Mb, we replaced measurements at each window with averages across sampled windows in its block. We kept pair membership and weights fixed and refitted the models at each width. The margin rose from 0.31 pp at the original resolution to 6.24 at 100 kb, 14.02 at 250 kb and 23.81 at 2 Mb (Fig.~\ref{fig:M3}b). The change of 23.50 pp (16.58–30.63) persisted when we refitted the models within every chromosome resample (15.19–32.66). Shifting the 2 Mb grid by 0.5, 1 or 1.5 Mb gave changes of 24.71–25.87 pp.
+A pair of distant windows can still carry highly local sequence information. To separate distance from resolution, we changed the area represented by each measurement without moving the two windows. For the 188,010 pairs separated by 3.2–6.4 Mb, we replaced measurements at each window with averages across sampled windows in its block. We kept pair membership and weights fixed and refitted the models at each width. The margin rose from 0.31 pp at the original resolution to 6.24 at 100 kb, 14.02 at 250 kb and 23.81 at 2 Mb (Fig.~\ref{fig:M3}b). The change of 23.50 pp (16.58–30.63) persisted when we refitted the models within every chromosome resample (15.19–32.66). Shifting the 2 Mb grid by 0.5, 1 or 1.5 Mb gave changes of 24.71–25.87 pp.
 
 !M3 \textbf{What changes when the same pairs are averaged?} \textbf{a,} Tail age and month-24 exposure. Each point compares the incremental gains of histone and sequence predictors on individual window differences. The first band covers 25–50 kb, the last 25.6–51.2 Mb. Lines show full-data fits of a ramp and a step. \textbf{b,c,} The same pairs at every width, indexed by the original window centres. Width 1 denotes the unaveraged kilobase. \textbf{b,} Difference in gains as a fraction of original covariance at each width. \textbf{c,} Separate reductions in covariance of methylation differences in squared percentage points. Bars show central 95\% intervals from 3,000 paired chromosome resamples with predictions fixed. Axis positions denote ordered categories in \textbf{b,c}.
 
@@ -64,7 +64,7 @@ At the same separation, the margin rose by 13.91 pp for the two age series and 2
 
 ## The relative change recurs across exposure collections
 
-We compared the same pairs before and after averaging at each collection. We used absolute gains because covariance can approach zero when exposure labels are reassigned.
+Reassigning exposure labels can bring the covariance close to zero, making a gain expressed as a fraction of that covariance unstable. We therefore compared absolute gains for the same pairs before and after averaging in each collection.
 
 In every collection the contribution of sequence fell more than that of histone profiles (Table~\ref{tab:six}). The mean declines were 1.185 and 0.326 pp$^2$, respectively. Their difference of 0.859 pp$^2$ ranged from 0.799 to 0.936 on omitting one tail profile and from 0.777 to 0.932 on omitting one collection. At month 24 all four possible comparisons of one control pool with one exposed pool gave positive differences (0.548–1.188 pp$^2$).
 
@@ -97,7 +97,7 @@ A smaller residual covariance need not mean smaller errors for both outcomes. We
 
 ## Which prediction improved when covariance fell?
 
-We asked how well each model predicted the average of the age and exposure contrasts and half their difference. An error shared equally by the two predictions affects only the average. Equal errors in opposite directions affect only the difference. A covariance score rewards a reduction in the first error and penalises an equally useful reduction in the second (Methods).
+We asked how well each model predicted the average of the age and exposure contrasts and half their difference. An error shared equally by the two predictions affects only their average, whereas equal errors in opposite directions affect only their difference. A covariance score rewards a reduction in the first error and penalises an equally useful reduction in the second (Methods).
 
 On the month-24 grid after averaging, histone profiles reduced squared error by 0.944 pp$^2$ for the average and by 0.041 pp$^2$ for the half-difference relative to sequence (Table~\ref{tab:axes}). Subtracting these gains gives the 0.903 pp$^2$ covariance advantage. Adding them gives the 0.985 pp$^2$ mean improvement across outcomes. The average accounted for 95.8\% of that improvement, or 93.3\% after scaling each observed contrast to unit root mean square. On the shared grid both month-24 intervals included zero.
 
@@ -188,7 +188,7 @@ Adding measured age differences in H3K9me2, H3K27me3, H3K4me3 and H3K27ac to the
 \FloatBarrier
 # Discussion
 
-A prediction about an individual window and a prediction about its surrounding block answer different biological questions. The age and exposure contrasts illustrate why. At separations of several megabases, sequence and histone profiles removed similar amounts of covariance between the two contrasts at month 24. Pooling neighbouring measurements left much less of the sequence contribution. A long-range predictor can therefore appear dominant because it retains more information under averaging, even when its own absolute contribution falls. Most of the shift at month 24 was present when the model remained fixed and only the scoring changed. Evaluating age and exposure at different windows in the same blocks gave similar evidence for regional prediction. Neither comparison requires an age-dependent redistribution of histones.
+A model that predicts the mean response of a chromosomal block may still give little guidance about which window within that block is most susceptible. The age and exposure contrasts show how this distinction affects the comparison between sequence and chromatin. At separations of several megabases, sequence and histone profiles removed similar amounts of covariance between the two contrasts at month 24. Pooling neighbouring measurements left much less of the sequence contribution. A long-range predictor can therefore appear dominant because it retains more information under averaging, even when its own absolute contribution falls. Most of the shift at month 24 was present when the model remained fixed and only the scoring changed. Evaluating age and exposure at different windows in the same blocks gave similar evidence for regional prediction. Neither comparison requires an age-dependent redistribution of histones.
 
 If the biological question is where exposure differs from ageing, the prediction to evaluate is their difference. The strongest result here concerns their average. The two contrasts share a measurement scale, but their average alone cannot identify a common mechanism. In particular, a predictor of the larger contrast can predict the average with little information about the smaller one.
 
@@ -277,7 +277,7 @@ The GEO series above and the accession manifests identify the source data. The a
 
 # Code availability
 
-The profile, restriction and penalty analyses are implemented in \texttt{mouse.py}, \texttt{support.py} and \texttt{penalty.py}. Distance and averaging analyses use \texttt{separation.py}, \texttt{refit\_intervals.py}, \texttt{exposure\_scale.py}, \texttt{profile\_sensitivity.py}, \texttt{scoring.py}, \texttt{outcome\_checks.py} and \texttt{distinct\_windows.py}. The human skin analysis is reported separately. It uses the mouse regional reference model but has different donors, assays and endpoints. The accompanying measurement audit provides \texttt{duality.py} and \texttt{axes.tsv} for the error decomposition.
+The profile, restriction and penalty analyses are implemented in \texttt{mouse.py}, \texttt{support.py} and \texttt{penalty.py}. Distance and averaging analyses use \texttt{separation.py}, \texttt{refit\_intervals.py}, \texttt{exposure\_scale.py}, \texttt{profile\_sensitivity.py}, \texttt{scoring.py}, \texttt{outcome\_checks.py} and \texttt{distinct\_windows.py}. The human skin analysis uses the mouse regional reference model with different donors, assays and endpoints.[@gs9] Its comparison of local exclusions addresses the placement of reference measurements, whereas here we vary the resolution of the methylation outcome. The accompanying measurement audit provides \texttt{duality.py} and \texttt{axes.tsv} for the error decomposition.
 
 # Funding
 

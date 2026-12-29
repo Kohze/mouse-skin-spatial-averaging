@@ -33,3 +33,4 @@ lopez	10.64898/2026.04.09.717557		Flanking DNA sequences determine DNA methylati
 zhangpred	10.1186/s13059-015-0581-9	25616342	Predicting genome-wide DNA methylation using methylation marks, genomic position, and DNA regulatory elements.	Zhang W, Spector TD, Deloukas P, Bell JT, Engelhardt BE	Genome Biol	2015	16	14
 suzuki	10.1101/gr.116509.110	21957152	Late-replicating heterochromatin is characterized by decreased cytosine methylation in the human genome.	Suzuki M, Oda M, Ramos MP, Pascual M, Lau K, Stasiek E et al.	Genome Res	2011	21	1833-1840
 thurman	10.1142/9789812776136_0021	18229687	Multi-scale correlations in continuous genomic data.	Thurman RE, Noble WS, Stamatoyannopoulos JA.	Pac Symp Biocomput	2008		201-215
+gs9	10.5281/zenodo.25697276		Genomic distance and window selection shape associations between H3K9 reference profiles and methylation in ageing human skin	Gounder R, Schmidt S	Zenodo preprint	2026		

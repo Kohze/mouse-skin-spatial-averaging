@@ -33,3 +33,4 @@ number	key	doi	title
 32	multi	10.1038/nmeth.2924	Multiscale representation of genomic signals.
 33	scale	10.1038/s41567-026-03263-x	Scaling and self-similarity in the formation of the embryonic epigenome.
 34	hydro	10.1371/journal.pone.0008888	The behaviour of 5-hydroxymethylcytosine in bisulfite sequencing.
+35	gs9	10.5281/zenodo.25697276	Genomic distance and window selection shape associations between H3K9 reference profiles and methylation in ageing human skin
